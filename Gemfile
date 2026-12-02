@@ -13,6 +13,6 @@ group :development, :test do
   gem "rack-test", "~> 2"
   gem "standard", "~> 1"
   gem "pry"
-  gem "webmock", "~> 3.38"
+  gem "webmock", "~> 4.0"
   gem "bundler-audit", "~> 0.9.3"
 end
